@@ -18,8 +18,32 @@ Sistema de Gestão Imobiliária desenvolvido em <strong>Laravel 12</strong>, per
 
 ---
 
+## 📸 Capturas de ecrã
+
+**Dashboard** — totais, faturação do mês (Chart.js), indicadores e vendas recentes
+![Dashboard](screenshots/dashboard.jpg)
+
+**Gestão de apartamentos** — fotografias, pesquisa, ordenação e paginação
+![Apartamentos](screenshots/apartamentos.jpg)
+
+**Gestão de vendas**
+![Vendas](screenshots/vendas.jpg)
+
+<table>
+<tr>
+<td width="50%"><b>Login</b><br><img src="screenshots/login.jpg" alt="Login"></td>
+<td width="50%"><b>Registo de apartamento</b><br><img src="screenshots/novo-apartamento.jpg" alt="Novo apartamento"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><b>Relatório PDF de vendas (DomPDF)</b><br><img src="screenshots/relatorio-pdf.jpg" width="420" alt="Relatório PDF"></td>
+</tr>
+</table>
+
+---
+
 ## 📑 Índice
 
+- [Capturas de ecrã](#-capturas-de-ecrã)
 - [Funcionalidades](#-funcionalidades)
 - [Tecnologias](#-tecnologias)
 - [Perfis de Utilizador](#-perfis-de-utilizador)
