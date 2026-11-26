@@ -22,15 +22,15 @@ Sistema de Gestão Imobiliária desenvolvido em <strong>Laravel 12</strong>, per
 
 <table>
 <tr>
-<td width="50%" align="center"><b>Dashboard</b><br><img src="screenshots/dashboard.jpg" alt="Dashboard"></td>
-<td width="50%" align="center"><b>Gestão de apartamentos</b><br><img src="screenshots/apartamentos.jpg" alt="Apartamentos"></td>
-</tr>
-<tr>
-<td width="50%" align="center"><b>Gestão de vendas</b><br><img src="screenshots/vendas.jpg" alt="Vendas"></td>
-<td width="50%" align="center"><b>Registo de apartamento</b><br><img src="screenshots/novo-apartamento.jpg" alt="Novo apartamento"></td>
-</tr>
-<tr>
 <td width="50%" align="center"><b>Login</b><br><img src="screenshots/login.jpg" alt="Login"></td>
+<td width="50%" align="center"><b>Dashboard</b><br><img src="screenshots/dashboard.jpg" alt="Dashboard"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Gestão de apartamentos</b><br><img src="screenshots/apartamentos.jpg" alt="Apartamentos"></td>
+<td width="50%" align="center"><b>Gestão de vendas</b><br><img src="screenshots/vendas.jpg" alt="Vendas"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Registo de apartamento</b><br><img src="screenshots/novo-apartamento.jpg" alt="Novo apartamento"></td>
 <td width="50%" align="center"><b>Relatório PDF (DomPDF)</b><br><img src="screenshots/relatorio-pdf.jpg" alt="Relatório PDF"></td>
 </tr>
 </table>
